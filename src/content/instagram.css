@@ -1,0 +1,5 @@
+/* Hide Instagram explore and reels buttons from sidebar if possible */
+a[href*="/explore/"],
+a[href*="/reels/"] {
+    display: none !important;
+}

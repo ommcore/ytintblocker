@@ -1,0 +1,10 @@
+/* Hide addictive elements globally */
+ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+ytd-guide-entry-renderer:has(a[title="Shorts"]),
+ytd-guide-entry-renderer:has(a[title="Trending"]),
+ytd-rich-shelf-renderer[is-shorts],
+ytd-reel-shelf-renderer,
+#secondary /* sidebar recommendations */,
+.ytd-watch-next-secondary-results-renderer {
+    display: none !important;
+}
